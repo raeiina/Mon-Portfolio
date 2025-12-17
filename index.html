@@ -1,0 +1,215 @@
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/normalize.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+    <!-- ================= ENTÊTE ================= -->
+    <header id="entete">
+        <div class="logo">
+            <img src="images/icon.png" alt="Logo du site" style="width: 50px; height: 50px;">
+            <h1>Portfolio – Rayna Sillini</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#inscription">Me contacter</a></li>
+                <li><a href="#tableau">Disponibilités</a></li>
+                <li><a href="#articles">À propos</a></li>
+                <li><a href="#galerie">Projets</a></li>
+                <li><a href="#pied">Contact</a></li>
+            </ul>
+        </nav>
+
+        <input type="search" placeholder="Recherche">
+    </header>
+
+    <!-- ================= ACCUEIL ================= -->
+    <section id="accueil" class="plein-ecran">
+        <div class="accueil-flex">
+            <p>TP2</p>
+            <h2>Le Portfolio</h2>
+            <p>de Rayna Sillini</p>
+            <p>Intégration web & design numérique</p>
+            <p>582-1W1 – Mise en page Web</p>
+            <p>Techniques d’intégration multimédia</p>
+            <p>Collège de Maisonneuve - Automne 2025</p>
+            <a href="https://github.com/raeiina/Mon-Portfolio.git">Mon GitHub</a>
+        </div>
+    </section>
+
+    <!-- ================= INSCRIPTION ================= -->
+    <section id="inscription" class="plein-ecran">
+        <h2>Me contacter pour un projet</h2>
+    <form>
+        <label>Nom complet
+            <input type="text" required>
+        </label>
+
+        <label>Adresse courriel
+            <input type="email" required>
+        </label>
+
+        <label>Type de projet
+            <select>
+                <option>Site web</option>
+                <option>Design graphique</option>
+                <option>Portfolio</option>
+                <option>Autre</option>
+            </select>
+        </label>
+
+        <label>Budget estimé ($)
+            <input type="number" min="100">
+        </label>
+
+        <fieldset>
+            <legend>Délai souhaité</legend>
+            <label><input type="radio" name="delai"> Urgent</label>
+            <label><input type="radio" name="delai"> Flexible</label>
+        </fieldset>
+
+        <label>
+            <input type="checkbox"> J’accepte d’être recontacté(e)
+        </label>
+
+        <label>Description du projet
+            <textarea placeholder="Parlez-moi de votre idée…"></textarea>
+        </label>
+
+        <div class="boutons">
+            <button type="submit">Envoyer la demande</button>
+            <button type="reset">Réinitialiser</button>
+        </div>
+    </form>
+    </section>
+
+    <!-- ================= TABLEAU ================= -->
+    <section id="tableau" class="plein-ecran">
+        <h2>Mes disponibilités</h2>
+
+        <table>
+        <caption>Disponibilités pour mandats et projets</caption>
+
+        <thead>
+            <tr>
+                <th>Jour</th>
+                <th>Avant-midi</th>
+                <th>Après-midi</th>
+                <th>Soir</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th>Lundi</th>
+                <td>Disponible</td>
+                <td>Disponible</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <th>Mardi</th>
+                <td>—</td>
+                <td>Disponible</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <th>Mercredi</th>
+                <td>Disponible</td>
+                <td>—</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <th>Jeudi</th>
+                <td>Disponible</td>
+                <td>Disponible</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <th>Vendredi</th>
+                <td>—</td>
+                <td>Disponible</td>
+                <td>—</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4">Disponibilités sujettes à changement</td>
+            </tr>
+        </tfoot>
+    </table>
+    </section>
+
+    <!-- ================= ARTICLES ================= -->
+    <section id="articles" class="plein-ecran">
+    <h2>À propos</h2>
+    <h3>Mon approche en design et intégration web</h3>
+
+        <div class="articles-flex">
+            <article>
+        <img src="images/moodboard.png" alt="Processus créatif" style="height: 350px; width: 280px;">
+        <p>
+            Je m’intéresse au design centré sur l’utilisateur, en combinant esthétique,
+            clarté et accessibilité afin de créer des expériences numériques efficaces.
+        </p>
+    </article>
+
+    <article>
+        <img src="images/exemple.png" alt="Intégration web">
+        <p>
+            L’intégration web me permet de transformer des concepts visuels en interfaces
+            fonctionnelles grâce au HTML, CSS et aux flexbox.
+        </p>
+    </article>
+        </div>
+    </section>
+
+    <!-- ================= GALERIE ================= -->
+    <section id="galerie" class="plein-ecran">
+        <h2>Galerie</h2>
+
+        <div class="galerie-flex">
+            <img src="images/vertical.jpg" alt="Projet graphique vertical">
+            <img src="images/img2.png" alt="Illustration numérique">
+            <img src="images/tpprint.jpg" alt="Projet imprimé">
+            <img src="images/img4.png" alt="Design graphique poster">
+            <img src="images/carre.jpg" alt="Composition graphique carrée">
+        </div>
+    </section>
+
+    <!-- ================= PIED DE PAGE ================= -->
+    <footer id="pied" class="plein-ecran">
+        <div class="footer-info">
+        <p>Rayna Sillini – Designer & intégratrice web</p>
+        <p>Collège de Maisonneuve – Techniques d’intégration multimédia</p>
+        </div>
+        <div class="footer-social">
+            <h3>Médias sociaux</h3>
+                <a href="https://www.behance.net/raynae">
+                    <img src="images/behancelogo.png" width="33" 
+                    height="33" alt="Facebook">
+                </a>
+                    <img src="images/instagram-32.png" width="33" 
+                        height="33" alt="Instagram">
+                    <a href="https://github.com/raeiina/Mon-Portfolio.git">
+                    <img src="images/githublogo.svg" width="33" 
+                        height="33" alt="Youtube">
+                        </a>
+                    </div>
+        <cite>Avis de confidentialité | Privacy Notice</cite>
+    </footer>
+
+    </body>
+    </html>
